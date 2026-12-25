@@ -42,7 +42,7 @@ The application creates 11 default users in `storagemanagerdummy.cpp` on start u
 - When closing the app, if the `x` button in the corner is pressed when on the customer page (i.e. not logged out), the app hangs. If this happens, press the red square button in qt creator to stop it, or you will get a `text file busy` error
 
 ##  database setup.
-We used option A, on launch the program will copy a basic database from the zip and use that as the database in the build file, if there isn't one already. if you delete the database in the file it will just reset the data. 
+On launch the program will copy a basic database from the zip and use that as the database in the build file, if there isn't one already. if you delete the database in the file it will just reset the data. 
 
 you do not need to do anything for the database it will just work!
 
