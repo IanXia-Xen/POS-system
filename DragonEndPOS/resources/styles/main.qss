@@ -1,0 +1,376 @@
+/* 
+   GENERAL BACKGROUNDS   GENERAL BACKGROUNDS   GENERAL BACKGROUNDS   GENERAL BACKGROUNDS   
+*/
+
+QWidget#administratorPage,
+QWidget#orderDetailsContainer,
+QWidget#orderQueueContainer,
+QWidget#kitchenStaffPage,
+QWidget#managerPage,
+QWidget#cashierPage,
+QWidget#loginPage,
+QWidget#customerPage,
+QWidget#menuPage,
+QWidget#menuContainer,
+QWidget#cartPage,
+QWidget#cartContainer,
+QWidget#checkoutPage,
+QWidget#checkoutContainer,
+QScrollArea {
+    background-color: #29636c;
+}
+
+/* 
+   GENERAL TEXT   GENERAL TEXT   GENERAL TEXT   GENERAL TEXT   GENERAL TEXT   GENERAL TEXT
+*/
+
+QLabel {
+    color: #e1e9ec;
+    font-family: Arial;
+    font-size: 16px;
+    background-color: transparent;
+}
+
+QLabel#titleLabel,
+QLabel#cartTitle {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+QLabel#orderQueueTitle,
+QLabel#sectionTitle,
+QLabel#totalLabel,
+QLabel#cartSummaryTitle,
+QLabel#cartTotal {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+QLabel#itemName,
+QLabel#cartItemName,
+QLabel#cartItemTotal,
+QLabel#cartTotalText,
+QLabel#quantityLabel {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLabel#subtitleLabel,
+QLabel#itemPrice,
+QLabel#cartUnitPrice,
+QLabel#cartItemCount,
+QLabel#cartSummaryText,
+QLabel#emptyCartLabel {
+    color: #abbec4;
+}
+
+QLabel#errorLabel {
+    color: #fb8282;
+    font-size: 14px;
+}
+
+
+/*
+   PANELS AND CARDS PANELS AND CARDS PANELS AND CARDS PANELS AND CARDS PANELS AND CARDS PANELS AND CARDS PANELS AND CARDS
+*/
+
+QFrame#header,
+QFrame#orderQueueElement,
+QFrame#sidebar,
+QFrame#bottomBar,
+QFrame#loginCard,
+QFrame#menuItemCard,
+QFrame#cartRow,
+QFrame#cartSummary {
+    background-color: #11292f;
+    border: 1px solid #18383f;
+    border-radius: 12px;
+}
+
+QFrame#loginCard,
+QFrame#cartRow,
+QFrame#cartSummary {
+    border-radius: 16px;
+}
+
+QFrame#menuItemCard:hover {
+    border-color: #5694a2;
+}
+
+
+/*
+   GENERAL BUTTONS GENERAL BUTTONS GENERAL BUTTONS GENERAL BUTTONS GENERAL BUTTONS GENERAL BUTTONS GENERAL BUTTONS
+*/
+
+
+QPushButton {
+    background-color: #488493;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #5694a2;
+}
+
+QPushButton:pressed {
+    background-color: #376772;
+}
+
+QPushButton:disabled {
+    background-color: #34474c;
+    color: #829398;
+}
+
+
+/*
+   SECONDARY BUTTONS   SECONDARY BUTTONS   SECONDARY BUTTONS   SECONDARY BUTTONS   SECONDARY BUTTONS   SECONDARY BUTTONS   SECONDARY BUTTONS
+ */
+
+
+QFrame#orderQueueElement QPushButton,
+QFrame#sidebar QPushButton {
+    background-color: #244850;
+    text-align: left;
+    padding: 16px;
+}
+
+QFrame#orderQueueElement QPushButton#completeButton,
+QFrame#sidebar QPushButton#logoutButton {
+    background-color: #488493;
+}
+
+QPushButton#cartBackButton,
+QPushButton#cartLogoutButton {
+    background-color: #11292f;
+}
+
+QFrame#orderQueueElement QPushButton:hover,
+QFrame#orderQueueElement QPushButton#completeButton:hover,
+QFrame#sidebar QPushButton:hover,
+QFrame#sidebar QPushButton#logoutButton:hover,
+QPushButton#cartBackButton:hover,
+QPushButton#cartLogoutButton:hover {
+    background-color: #5694a2;
+}
+
+
+/* 
+   INPUT FIELDS INPUT FIELDS INPUT FIELDS INPUT FIELDS INPUT FIELDS INPUT FIELDS INPUT FIELDS INPUT FIELDS INPUT FIELDS
+*/
+
+QLineEdit {
+    background-color: #d6d8d9;
+    color: #10282e;
+    border: 1px solid #abbec4;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 15px;
+}
+
+QLineEdit:focus {
+    border-color: #5d98a5;
+}
+
+
+/* 
+   IMAGE PLACEHOLDERS   IMAGE PLACEHOLDERS   IMAGE PLACEHOLDERS   IMAGE PLACEHOLDERS   IMAGE PLACEHOLDERS   IMAGE PLACEHOLDERS   IMAGE PLACEHOLDERS   IMAGE PLACEHOLDERS
+
+*/
+
+QLabel#itemImage,
+QLabel#cartItemImage {
+    background-color: #244850;
+    color: #abbec4;
+    border-radius: 8px;
+}
+
+QLabel#cartItemImage {
+    font-size: 12px;
+}
+
+
+/* 
+   LOGIN SPECIFIC   LOGIN SPECIFIC   LOGIN SPECIFIC   LOGIN SPECIFIC   LOGIN SPECIFIC   LOGIN SPECIFIC   LOGIN SPECIFIC
+*/
+
+QWidget#loginPage QLabel#subtitleLabel {
+    font-size: 20px;
+}
+
+
+/* 
+   CART SPECIFIC   CART SPECIFIC   CART SPECIFIC   CART SPECIFIC   CART SPECIFIC   CART SPECIFIC   CART SPECIFIC   CART SPECIFIC
+*/
+
+QPushButton#cartBackButton {
+    border-radius: 22px;
+    font-size: 24px;
+    padding: 0px;
+}
+
+QPushButton#quantityButton {
+    background-color: transparent;
+    color: #e1e9ec;
+    border: 1px solid #5694a2;
+    border-radius: 16px;
+    font-size: 18px;
+    padding: 0px;
+}
+
+QPushButton#quantityButton:hover {
+    background-color: #488493;
+}
+
+QPushButton#quantityButton:disabled {
+    background-color: #34474c;
+    color: #829398;
+    border-color: #34474c;
+}
+
+QPushButton#clearCartButton {
+    background-color: transparent;
+    color: #fb8282;
+    font-size: 14px;
+    padding: 8px;
+}
+
+QPushButton#clearCartButton:hover {
+    background-color: #11292f;
+}
+
+QPushButton#clearCartButton:disabled {
+    color: #829398;
+}
+
+QPushButton#cartCheckoutButton {
+    border-radius: 12px;
+    font-size: 18px;
+}
+
+QFrame#cartDivider {
+    background-color: #244850;
+    border: none;
+}
+
+QLabel#emptyCartLabel {
+    font-size: 20px;
+    padding: 40px;
+}
+
+
+/* 
+   SCROLLBARS   SCROLLBARS   SCROLLBARS   SCROLLBARS   SCROLLBARS   SCROLLBARS   SCROLLBARS   SCROLLBARS   SCROLLBARS
+*/
+
+QScrollArea {
+    border: none;
+}
+
+QScrollBar:vertical {
+    background-color: #244850;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #488493;
+    border-radius: 5px;
+    min-height: 25px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #5694a2;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+/* 
+ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE ACCOUNT PAGE 
+*/
+
+#accountPage {
+    background-color: #f1efef;
+}
+
+#accountPage QLabel {
+    color: #122f38;
+}
+
+#accountPage #titleLabel {
+    color: white;
+}
+
+QFrame#accountFrame,
+QFrame#balanceCard {
+    background-color: white;
+    border: 1px solid #d6d9da;
+    border-radius: 12px;
+}
+
+QLabel#accountName,
+QLabel#balanceValue {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#accountPage QLineEdit {
+    background-color: #d2d5d6;
+    color: #132f37;
+    border: 1px solid #cecdcd;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+QLabel#accountFieldLabel {
+    color: #102B33;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* 
+ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY ORDER HISTORY 
+*/
+
+#customerDashboard QLabel {
+    color: #122e37;
+    background: transparent;
+}
+
+#customerDashboard #titleLabel {
+    color: white;
+}
+
+#customerDashboard #balanceValue {
+    color: #122f38;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#customerDashboard #sectionTitle,
+#customerDashboard #accountFieldLabel {
+    color: #112e37;
+    font-weight: bold;
+}
+
+#customerDashboard QTableWidget {
+    background: white;
+    color: #123039;
+}
+
+#customerDashboard QHeaderView::section {
+    background: #12313a;
+    color: white;
+    font-weight: bold;
+}
